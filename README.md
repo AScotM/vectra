@@ -2,7 +2,7 @@
 
 Linux runtime integrity engine. GPL-3.0-or-later. Rust 2024 (Rust 1.85+).
 
-Build: `cargo build --release` (requires access to crates.io or cached dependencies). Run `cargo test` and `cargo fmt` locally. The source has not been compiled in the authoring environment because Rust/Cargo are unavailable.
+Build: `cargo build --release` (requires access to crates.io or cached dependencies). Run `cargo test` and `cargo fmt` locally. 
 
 ```
 ./target/release/vectra dashboard
